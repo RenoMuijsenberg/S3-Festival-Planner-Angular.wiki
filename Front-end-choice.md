@@ -2,18 +2,21 @@
 
 ## Options
 ### React: 
-•	Features:
-o	Library
-o	JSX 
-o	All JavaScript
-o	Needs additional packages (routing, requests)
-o	Regularly updates
-o	From Facebook
-o	Can built mobile apps with React native or Ionic
-•	Accessibility: 
-o	JSX is optional, can be strange to learn
-o	Community managed packages
-o	Core SPA features need to be manually added
+
+* Features:
+** Library
+** JSX 
+** All JavaScript
+** Needs additional packages (routing, requests)
+** Regularly updates
+** From Facebook
+** Can built mobile apps with React native or Ionic
+
+* Accessibility: 
+** JSX is optional, can be strange to learn
+** Community managed packages
+** Core SPA features need to be manually added
+
 ### Angular:
 •	Features:
 o	From google
