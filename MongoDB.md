@@ -16,6 +16,7 @@ db.CollectionName.drop();
 
 ### Insert into collection
 db.CollectionName.insert();
+db.CollectionName.insertMany();
 
 ### Showcollection inside database
 show collections
