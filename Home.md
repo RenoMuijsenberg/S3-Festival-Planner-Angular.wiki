@@ -1,12 +1,9 @@
 # Festival planner:
-## Mijn inspiratie:
-Zelf ben ik niet de beste planner en vaak vergeet ik iets of kom ik pas in de laatste paar dagen er weer achter dat ik iets geplant heb staan. Dit komt doordat ik vaak geen zin of het te veel moeite vind om iets in mijn agenda te zetten. Toch houden mijn vrienden en ik er wel van om op zijn tijd naar een festival te gaan of een feest te geven. Voor mij zou het dus heel handig zijn als je een globale plek hebt waar je kunt kijken voor een geschikt festival, dit kunt reserveren en het vervolgens door op een knop te klikken dit automatisch in je agenda komt te staan. 
+## My inspiration:
+When I look at myself, I notice that I am not the best planner. I often completely forget or think about it in the last couple of days when I planned something. This is because I am either to lazy or I find it to much work to put something in my calendar. Even so my friends and I like to go to a festival or give a party from time to time. For me personally it would be nice to have a place where I can look at upcoming festivals, order a ticket for those festivals and even put the date directly into my calendar. 
 
-## Het project:
-Een website waarop je makkelijk een overzicht krijgt te zien van festivals die binnenkort zullen plaats vinden. Er zullen twee soort gebruikers op de website zijn: een standaard gebruiker en een admin. 
-De standaard gebruiker krijgt wanneer hij/zij de website bezoekt een overzicht van festivals die binnenkort zullen plaats vinden in een lijst. Deze pagina bevat de standaard informatie van het festival (naam, datum, plaats, tijd). Voor meer informatie over het festival kan de gebruiker op het festival klikken om vervolgens naar een diepte pagina te gaan. Op deze diepte pagina is informatie te zien zoals: beschrijving, prijs, link naar officiële website en knop om datum direct in agenda toe te voegen (google kalander api).
-De admin gebruiker kan alles wat de standaard gebruiker ook kan plus nog het aanmaken, updaten, verwijderen van de festivals.
-
+## The project:
+I am going to make a website where you can view upcoming festivals. There will be two kinds of users on the website: A normal user and an Admin. When the normal user visits the website, he/she will be presented with a list of upcoming festivals. This page will contain standard information about festivals like name, price, date, weekday and time. For more information about a specific festival you can click on the item in the list and it will take you to a detail page. The detail page will be a standard page that contains some more information about the festivals like description, link to official website, the line-up and a button that will put this date directly into you google calendar. An admin user when logged in will be able to manage the data for upcoming festivals.
 
 ## User story’s:
 
