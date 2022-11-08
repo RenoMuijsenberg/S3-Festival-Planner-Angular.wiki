@@ -25,7 +25,9 @@
 
 #### Finish feature
 * Open a terminal in the project folder
-* `git flow feature finish {feature name}`
+* `git flow feature publish {feature name}` this will push it to the origin/feature branch on the github.
+* Go to this project on github
+* Create pull request to merge in DEV
 
 ### Read how to start a local development server
 [Start developing](https://github.com/RenoMuijsenberg/S3-Festival-Planner-Angular/wiki/Start-developing)
