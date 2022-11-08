@@ -18,14 +18,6 @@ Acceptance criteria:
 * When I click on a festival in the quick view it takes me to a detailed page about this festival
 * The detailed page contains the name, date, time, price, location, description, line up
 
- 
-As the administrator of the website, I want an admin panel where I can manage all festivals so that the hardcore festival fan can easily see all the festivals
-Acceptance criteria: 
-* There will be a page for admin only where he can manage the festivals
-* The admin can create new festivals with the information: name, description, price, date, time, location, line-up within the admin page
-* The admin can delete festivals within the admin page
-* The admin can update festivals within the admin page
-
-As a hardcore festival fan, I want to be able to easily add a festival I booked to my calendar app so that managing my time gets better
+As a hardcore festival fan, I want to be able to easily add a festival I booked to my google calendar app so that managing my time gets better
 Acceptance criteria: 
 * A button will automatically put the festival with name, time and date in my google calendar. 
