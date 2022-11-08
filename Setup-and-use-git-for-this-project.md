@@ -26,3 +26,6 @@
 #### Finish feature
 * Open a terminal in the project folder
 * `git flow feature finish {feature name}`
+
+### Read how to start a local development server
+[Start developing](https://github.com/RenoMuijsenberg/S3-Festival-Planner-Angular/wiki/Start-developing)
