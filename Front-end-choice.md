@@ -49,3 +49,5 @@ Accessibility:
 
 ## My choice:
 My choice for front end framework will be angular, I made this choice because I already used the others once for some project. I want to expand my knowledge in as much of the different options to get a feel for all of them.
+
+Read next: [User story's](https://github.com/RenoMuijsenberg/S3-Festival-Planner-Angular/wiki/User-story's)
