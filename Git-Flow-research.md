@@ -109,3 +109,4 @@ A downside of using Git flow is that it is not great for using it when your proj
 
 Whether or not Git flow is convenient to use is different for each project. You have to see for yourself/ decide with a team Git flow is the way to go for your project. If not you can always consider a different branching strategy or think of one yourself.
 
+Read next: [Cors research](https://github.com/RenoMuijsenberg/S3-Festival-Planner-Angular/wiki/CORS-research)
