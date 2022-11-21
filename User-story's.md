@@ -14,3 +14,5 @@ Acceptance criteria:
 As a hardcore festival fan, I want to be able to easily add a festival I booked to my google calendar app so that managing my time gets better
 Acceptance criteria: 
 * A button will automatically put the festival with name, time and date in my google calendar. 
+
+Read next: [Project POC's](https://github.com/RenoMuijsenberg/S3-POC/tree/main)
