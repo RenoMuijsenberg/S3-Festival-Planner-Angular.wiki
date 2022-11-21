@@ -29,5 +29,4 @@
 * Go to this project on github
 * Create pull request to merge in DEV
 
-### Read how to start a local development server
-[Start developing](https://github.com/RenoMuijsenberg/S3-Festival-Planner-Angular/wiki/Start-developing)
+Read next: [Start developing](https://github.com/RenoMuijsenberg/S3-Festival-Planner-Angular/wiki/Start-developing)
