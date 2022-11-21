@@ -100,6 +100,8 @@ When the development branch has enough features for the main branch and is ready
 ### Hotfix branch
 The hotfix branch gets used the quickly patch bugs/errors in the release branch. This achieves that your can work on the release branch without having interruption when fix bugs. You can create a hotfix branch by using the command: `git flow hotfix start {hotfix_name}` and when the fix is done you can finish it with: `git flow hotfix finish {hotfix_name}`.
 
+Soure(s): https://medium.com/swlh/using-gitflow-in-your-project-928d52e22f27, https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+
 ## Conclusion
 In this project whe sought to find an answer to the question 'How do you add Git flow to a project?'. For this I sought to answer the questions: What is git flow, What git strategies are also available, What are the disadvantages of those strategies. I made this research paper using the DOT framework.
 
