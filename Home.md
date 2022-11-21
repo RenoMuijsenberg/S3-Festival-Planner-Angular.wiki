@@ -4,3 +4,5 @@ When I look at myself, I notice that I am not the best planner. I often complete
 
 ## The project:
 I am going to make a website where you can view upcoming festivals. There will be two kinds of users on the website: A normal user and an Admin. When the normal user visits the website, he/she will be presented with a list of upcoming festivals. This page will contain standard information about festivals like name, price, date, weekday and time. For more information about a specific festival you can click on the item in the list and it will take you to a detail page. The detail page will be a standard page that contains some more information about the festivals like description, link to official website, the line-up and a button that will put this date directly into you google calendar. An admin user when logged in will be able to manage the data for upcoming festivals.
+
+Read next: [Frontend framework choices](https://github.com/RenoMuijsenberg/S3-Festival-Planner-Angular/wiki/Front-end-choice#my-choice)
