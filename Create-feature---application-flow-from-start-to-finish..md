@@ -47,6 +47,58 @@ I use Git bash as my terminal on a Windows 11 computer.
 
 Now Git flow is ready for use in this project. Know we need to setup Git flow our back-end project.
 * Type `cd ../S3-Festival-Service` and repeat the steps starting from creating the dev branch.
+* After these steps open the projects and type in both of the projects terminal `git checkout dev` to go to the dev branch.
+
+![image](https://user-images.githubusercontent.com/43666923/204748787-5eff4da5-8b5a-4e31-b177-d7267e7c202d.png)
+
+* In the Angular project type `npm i` to install all packages
+
+![image](https://user-images.githubusercontent.com/43666923/204748722-744113da-8af0-4ccc-9be9-51b88bc2d67e.png)
+
+* For the ASP.net we need to setup a local database.
+* Download and install a [Microsoft SQL Server and the SQL server manager](https://go.microsoft.com/fwlink/p/?linkid=2215158)
+* Open the SQL Server manager and connect to the just setup database
+
+![image](https://user-images.githubusercontent.com/43666923/204749154-ca3c2454-422f-4b3c-8d68-4b9a125cc6dc.png)
+
+* Once connected right click the folder 'databases' and select 'New database'
+
+![image](https://user-images.githubusercontent.com/43666923/204749554-a0246c3b-79bc-4723-b3c3-8d4f7275eb5d.png)
+
+* Make the database name 'FestivalPlanner' and hit OK this will have made a new database
+
+![image](https://user-images.githubusercontent.com/43666923/204749796-325a7baa-edd1-4429-835f-314f4c10e3f7.png)
+
+* After go to the ASP.net project and navigate to the 'appsettings.json' file.
+* Add the connection string but change the Server= To your own PC.
+
+![image](https://user-images.githubusercontent.com/43666923/204750317-3f2b89c6-6004-4776-ba4f-56d0174df80d.png)
+
+* After that we need to migrate our database files to the database via the ef-core toolkit.
+* In the console type `dotnet tool install --global dotnet-ef` to install the ef-core toolkit.
+* In the console type `dotnet ef database update --project FestivalService` to update the database.
+
+![image](https://user-images.githubusercontent.com/43666923/204751093-437ee5c7-47db-467d-9f6c-fc1c2b6ebd74.png)
+
+* After you can check in the SQL Server Manager if the tables are in the database
+
+![image](https://user-images.githubusercontent.com/43666923/204751219-4255b0c0-434c-4903-b833-6922a6f3e818.png)
+
+* Now right click this table and 'edit top 200 rows'
+
+![image](https://user-images.githubusercontent.com/43666923/204751420-5fd97d3b-71b7-4a9d-b679-335e23784c61.png)
+
+* Fill this with some dummy data the id needs to be a GUID so you can use this one: 'f618100f-c0ff-443d-9409-28ec8f0fb180'
+* Fill in like this or some formatting wont work in the front-end project
+
+![image](https://user-images.githubusercontent.com/43666923/204753071-15f87708-012c-4426-bffa-d3cfaf308f98.png)
+
+* You can check if everything works by starting the ASP.net project and hitting the get all festival endpoint
+
+![image](https://user-images.githubusercontent.com/43666923/204753488-a44b1270-2d4c-46fd-9a7d-06d401f61192.png)
+
+
+Now our local project are setup up and it is time to add a feature to the project. First of all it is important to check the GitHub board for available work. So we will open the [GitHub board](https://github.com/users/RenoMuijsenberg/projects/1/views/1).
 
 
 
