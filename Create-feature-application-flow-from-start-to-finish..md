@@ -223,6 +223,7 @@ If the feature is merged into main you can close the issue and drag it to the 'd
 
 ![image](https://user-images.githubusercontent.com/43666923/205624044-223b2e35-8bc8-4b2e-accb-5a979ce28a38.png)
 
+## GitHub automated workflows
 Once the changes are reviewed and merged GitHub will fire some workflows.
 
 ![image](https://user-images.githubusercontent.com/43666923/205622253-48e01d45-ea43-4e7f-89f3-0567684f6428.png)
