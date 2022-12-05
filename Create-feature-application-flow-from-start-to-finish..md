@@ -215,18 +215,41 @@ And click create pull request.
 
 ![image](https://user-images.githubusercontent.com/43666923/205619755-6c38ec23-5885-4984-9598-12eeb6437eb4.png)
 
-Now wait until this pull request is checked by one other person to get it merged into the dev branch. Once the feature is merged it will fire some GitHub actions workflows. 
+Now wait until this pull request is checked by one other person to get it merged into the dev branch. Move the issue on the github board to the in review column.
 
+![image](https://user-images.githubusercontent.com/43666923/205623709-29500078-2efd-40b1-81c4-dc40774deac5.png)
+
+If the feature is merged into main you can close the issue and drag it to the 'done' column.
+
+![image](https://user-images.githubusercontent.com/43666923/205624044-223b2e35-8bc8-4b2e-accb-5a979ce28a38.png)
+
+Once the changes are reviewed and merged GitHub will fire some workflows.
+
+![image](https://user-images.githubusercontent.com/43666923/205622253-48e01d45-ea43-4e7f-89f3-0567684f6428.png)
 
 And one will build and run the test for the project.
 
-
+![image](https://user-images.githubusercontent.com/43666923/205622352-faf9f813-b2b4-41ef-96f3-7f52690871cb.png)
 
 One will run a code quality check over the code with the sonar cloud scanner. 
 
-
+![image](https://user-images.githubusercontent.com/43666923/205622913-5da3042d-593e-440e-a045-bfa06f05f886.png)
+->
+![image](https://user-images.githubusercontent.com/43666923/205623248-cf86564b-cb0b-42e4-8cac-4f2bdd0095e8.png)
 
 One will push the latest docker image to the docker hub. 
+
+![image](https://user-images.githubusercontent.com/43666923/205622553-a863a7ac-633f-4d30-9266-55a83d8b6368.png)
+->
+![image](https://user-images.githubusercontent.com/43666923/205622665-1f05e7ee-93a8-4d65-a6fe-876c1da07b65.png)
+
+When the dev branch has enough features it is time to merge the development branch into the main branch. The main branch holds the live environment so this branch should not contain any bugs. Once merged it will again fire the same GitHub workflows but this time it will fire a workflow that pushes the docker container to an Azure container registry. 
+
+![image](https://user-images.githubusercontent.com/43666923/205626336-bf204877-ba8b-434f-a5fa-ff2c07afc44d.png)
+->
+![image](https://user-images.githubusercontent.com/43666923/205625584-93978a21-e07c-44d4-90bf-70779b411760.png)
+
+Then the Azure server will detect those changes and redeploy the new changes to the server. So the code will be live.
 
 
 
