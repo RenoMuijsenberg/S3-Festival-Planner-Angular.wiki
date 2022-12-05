@@ -98,7 +98,137 @@ Now Git flow is ready for use in this project. Know we need to setup Git flow ou
 ![image](https://user-images.githubusercontent.com/43666923/204753488-a44b1270-2d4c-46fd-9a7d-06d401f61192.png)
 
 
-Now our local project are setup up and it is time to add a feature to the project. First of all it is important to check the GitHub board for available work. So we will open the [GitHub board](https://github.com/users/RenoMuijsenberg/projects/1/views/1).
+Now our local project is setup up it is time to add a feature to the project. 
+
+## Creating the feature
+
+First of all it is important to check the GitHub board for available work. So we will open the [GitHub board](https://github.com/users/RenoMuijsenberg/projects/1/views/1) and check the backlog of issues that yet have to be done.
+
+![image](https://user-images.githubusercontent.com/43666923/205601327-a57d2ab4-d72d-4114-8da6-00f78500cf05.png)
+
+I will be working on the delete all festival issue.
+
+![image](https://user-images.githubusercontent.com/43666923/205601422-dde3b77d-8c78-4e52-bdba-263eed17eaac.png)
+
+I will assign my account to this issue and drag it to the in progress column.
+
+![image](https://user-images.githubusercontent.com/43666923/205601580-e873c59c-7d04-4e2d-9ae3-110c03d11744.png)
+->
+![image](https://user-images.githubusercontent.com/43666923/205601636-957e7847-b8a3-4cfb-acc8-0646873438d9.png)
+
+I will firstly make a feature branch to work in that matches the name of the feature. In the terminal type: `git flow feature start {name of the feature}`. This will switch you to a branch you can work on.
+
+![image](https://user-images.githubusercontent.com/43666923/205617277-27869b40-37db-41cd-97f2-239aff13a30b.png)
+
+Now in the code I firstly will make an endpoint in the festival controller to allow the method being accessed. 
+
+![image](https://user-images.githubusercontent.com/43666923/205603443-c9cb7f45-d380-4812-8a6a-e83bbb95c003.png)
+
+To test if this method is created run the application and check if the swagger UI shows the function.
+
+![image](https://user-images.githubusercontent.com/43666923/205603599-5b3a1a29-c7f8-43bb-a075-f51311dddbf1.png)
+
+Now that it is accessible we have to call the service from this function so I add the following code. This will give an error because it is not yet exposed by the interface.
+
+![image](https://user-images.githubusercontent.com/43666923/205604556-62567510-4f44-4972-b68e-2b78dbd28fc6.png)
+
+Now we have to create the function in the service and expose it via the interface so that the error in the controller will go away.
+
+![image](https://user-images.githubusercontent.com/43666923/205605366-e6243d0c-cab4-442d-94cb-e863517bc70d.png)
+
+To expose it go to the IFestivalService and add this part of the function.
+
+![image](https://user-images.githubusercontent.com/43666923/205605577-c24ec883-c54e-4abd-8b0e-889ca2161ee0.png)
+
+After this you will se that the error in the controller is gone and the function can be found. Now the next step is that we have an error in the service.  We will almost do the same thing as before but now in the repository and repository interface. This will be a bit more complicated as to we will need to delete everything from the database. So create the functions in the festival repository.
+
+![image](https://user-images.githubusercontent.com/43666923/205606238-7be3491b-a628-4b3a-897e-6997ed192a6b.png)
+
+And now add it to the interface.
+
+![image](https://user-images.githubusercontent.com/43666923/205606421-0f83e6d5-968a-40f1-8637-28f6ab169fcf.png)
+
+This will get rid of the error in the service. No the last thing we need to do is add the logic for deleting the data.
+
+![image](https://user-images.githubusercontent.com/43666923/205612000-af053912-4897-489b-8b55-84893a3dedd9.png)
+
+This will delete all the data from the festivals table in the database. In removed the async and Task<> from all the functions and the interfaces as the delete is not a async function. The function will return true when there is data deleted and false when there is no data deleted.
+
+The functions is not implemented in the backend and we can test is again by starting the application -> executing the functions via the Swagger UI and checking if the database is empty. 
+
+![image](https://user-images.githubusercontent.com/43666923/205612695-2d4a9421-7eb8-4020-90f8-27b80d081687.png) -> 
+![image](https://user-images.githubusercontent.com/43666923/205612742-6ac1d165-9582-4a10-8bb9-33fb5a89832b.png)
+
+The database is empty so it worked.
+
+## Testing the feature
+We are going to write a test for the service to check if the logic is good. The service does not contain logic so we will test of it return true or false. In the test project we will create a function annotated with the [fact] attribute to tell the code it is a test and add a descriptive function name.
+
+![image](https://user-images.githubusercontent.com/43666923/205613285-f9edc381-bd92-4bd6-8c4d-21ec7a831c36.png)
+
+In the arrange we will setup a mock of the repo that return true and inject it into the service so that when we call the function in the service it wont directly contact our backend. 
+
+![image](https://user-images.githubusercontent.com/43666923/205613813-637b9713-8b1b-49aa-8021-de7ca4ee937c.png)
+
+So next in the act we will fire this function and store the result in a variable.
+
+![image](https://user-images.githubusercontent.com/43666923/205614245-f9d9b2f2-9bfb-4b25-af4d-9ad2f0d51084.png)
+
+Next we will check if the stored variable is as expected. So we will test if it is true as this is what we gave to the mock.
+
+![image](https://user-images.githubusercontent.com/43666923/205616061-7bd22685-a217-4722-a05d-47e6a67028e5.png)
+
+Now we can run the test and check if it has passed.
+
+![image](https://user-images.githubusercontent.com/43666923/205616155-5f6cb77b-ec86-485b-ae1c-795e6fca9257.png)
+
+And it did so we successfully wrote a test. I will also write a test for when it gets false and check if this also passes. 
+
+![image](https://user-images.githubusercontent.com/43666923/205616360-4f83ee3b-cfb5-44b4-89cb-bdaab7792394.png)
+
+And as expected it will return false but the test will pass.
+
+![image](https://user-images.githubusercontent.com/43666923/205616441-7eab7e47-dff7-4301-b10d-320a54b96ea7.png)
+
+## Pushing feature to GitHub
+The code part of the feature is done. We will need to push these changes to the GitHub. First add all the changes for being commited.
+
+![image](https://user-images.githubusercontent.com/43666923/205617723-27963e03-21b0-4eb0-b437-c44a803f75b1.png)
+
+Then commit the changes with a descriptive message.
+
+![image](https://user-images.githubusercontent.com/43666923/205617864-c22c52c5-2334-4fd6-9cba-4a749c229a0f.png)
+
+Push these changes with the following command.
+
+![image](https://user-images.githubusercontent.com/43666923/205618790-cbe39be2-d769-4bb8-85cb-c60aa42c8cf5.png)
+
+After this is done the feature will be on its own branch on the repository. We will need to create a pull request on Git hub so go to the repository. And click compare and pull request.
+
+![image](https://user-images.githubusercontent.com/43666923/205619290-56e74371-dc9e-428d-a87b-6ee5e105ed7e.png)
+
+Make sure it will be merged into dev with these buttons.
+
+![image](https://user-images.githubusercontent.com/43666923/205619479-421ed6d7-a2fa-441a-be3b-e11ed3486d43.png)
+
+And click create pull request. 
+
+![image](https://user-images.githubusercontent.com/43666923/205619755-6c38ec23-5885-4984-9598-12eeb6437eb4.png)
+
+Now wait until this pull request is checked by one other person to get it merged into the dev branch. Once the feature is merged it will fire some GitHub actions workflows. 
+
+
+And one will build and run the test for the project.
+
+
+
+One will run a code quality check over the code with the sonar cloud scanner. 
+
+
+
+One will push the latest docker image to the docker hub. 
+
+
 
 
 
