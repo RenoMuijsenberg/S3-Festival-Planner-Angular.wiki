@@ -228,9 +228,12 @@ Once the changes are reviewed and merged GitHub will fire some workflows.
 
 ![image](https://user-images.githubusercontent.com/43666923/205622253-48e01d45-ea43-4e7f-89f3-0567684f6428.png)
 
+### Build and Test
 And one will build and run the test for the project.
 
 ![image](https://user-images.githubusercontent.com/43666923/205622352-faf9f813-b2b4-41ef-96f3-7f52690871cb.png)
+
+### SonarCloud Quality Check
 
 One will run a code quality check over the code with the sonar cloud scanner. 
 
@@ -238,12 +241,15 @@ One will run a code quality check over the code with the sonar cloud scanner.
 ->
 ![image](https://user-images.githubusercontent.com/43666923/205623248-cf86564b-cb0b-42e4-8cac-4f2bdd0095e8.png)
 
+### Push to Docker hub
+
 One will push the latest docker image to the docker hub. 
 
 ![image](https://user-images.githubusercontent.com/43666923/205622553-a863a7ac-633f-4d30-9266-55a83d8b6368.png)
 ->
 ![image](https://user-images.githubusercontent.com/43666923/205622665-1f05e7ee-93a8-4d65-a6fe-876c1da07b65.png)
 
+### Deploy to Azure
 When the dev branch has enough features it is time to merge the development branch into the main branch. The main branch holds the live environment so this branch should not contain any bugs. Once merged it will again fire the same GitHub workflows but this time it will fire a workflow that pushes the docker container to an Azure container registry. 
 
 ![image](https://user-images.githubusercontent.com/43666923/205626336-bf204877-ba8b-434f-a5fa-ff2c07afc44d.png)
